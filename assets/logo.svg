@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="28" fill="#c8ab76"/>
+<g stroke="#fff3d6" stroke-width="3">
+<rect x="30" y="30" width="56" height="56" fill="#b98d5a"/><rect x="92" y="30" width="56" height="56" fill="#a87f4e"/><rect x="154" y="30" width="56" height="56" fill="#b98d5a"/>
+<rect x="30" y="92" width="56" height="56" fill="#a87f4e"/><rect x="92" y="92" width="56" height="56" fill="#8a6a42"/><rect x="154" y="92" width="56" height="56" fill="#a87f4e"/>
+</g>
+<polygon points="100,128 118,104 140,112 142,134" fill="#b56545" stroke="#3a2c1c" stroke-width="3"/>
+<circle cx="120" cy="92" r="15" fill="#fff8e7" stroke="#3a2c1c" stroke-width="3"/>
+<text x="120" y="98" text-anchor="middle" font-size="16" fill="#3a2c1c">7</text>
+<line x1="176" y1="150" x2="216" y2="104" stroke="#6e4f2a" stroke-width="9" stroke-linecap="round"/>
+<polygon points="162,164 188,164 176,146" fill="#f0e1be"/>
+<text x="120" y="216" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#3a2c1c">ARA 988</text>
+</svg>
