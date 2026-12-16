@@ -1,0 +1,145 @@
+{
+  "nome": "Sítio Fictício da Colina (simulado)",
+  "largura": 8,
+  "altura": 6,
+  "camadas": [
+    {
+      "nome": "Superfície",
+      "profundidade_cm": 10,
+      "fragmentos": [
+        {
+          "id": "F01",
+          "tipo": "vidro",
+          "x": 1,
+          "y": 0,
+          "confianca": 0.9,
+          "periodo": "recente fictício"
+        },
+        {
+          "id": "F02",
+          "tipo": "cerâmica",
+          "x": 3,
+          "y": 1,
+          "confianca": 0.72,
+          "periodo": "recente fictício"
+        },
+        {
+          "id": "F03",
+          "tipo": "metal",
+          "x": 6,
+          "y": 0,
+          "confianca": 0.64,
+          "periodo": "recente fictício"
+        }
+      ]
+    },
+    {
+      "nome": "Ocupação",
+      "profundidade_cm": 45,
+      "fragmentos": [
+        {
+          "id": "F04",
+          "tipo": "cerâmica",
+          "x": 3,
+          "y": 2,
+          "confianca": 0.88,
+          "periodo": "ocupação fictícia"
+        },
+        {
+          "id": "F05",
+          "tipo": "cerâmica",
+          "x": 3,
+          "y": 2,
+          "confianca": 0.81,
+          "periodo": "ocupação fictícia"
+        },
+        {
+          "id": "F06",
+          "tipo": "osso",
+          "x": 4,
+          "y": 2,
+          "confianca": 0.77,
+          "periodo": "ocupação fictícia"
+        },
+        {
+          "id": "F07",
+          "tipo": "cerâmica",
+          "x": 4,
+          "y": 3,
+          "confianca": 0.84,
+          "periodo": "ocupação fictícia"
+        },
+        {
+          "id": "F08",
+          "tipo": "pedra lascada",
+          "x": 2,
+          "y": 3,
+          "confianca": 0.69,
+          "periodo": "ocupação fictícia"
+        },
+        {
+          "id": "F09",
+          "tipo": "osso",
+          "x": 5,
+          "y": 3,
+          "confianca": 0.58,
+          "periodo": "ocupação fictícia"
+        },
+        {
+          "id": "F10",
+          "tipo": "cerâmica",
+          "x": 3,
+          "y": 2,
+          "confianca": 0.93,
+          "periodo": "ocupação fictícia"
+        }
+      ]
+    },
+    {
+      "nome": "Fundação",
+      "profundidade_cm": 95,
+      "fragmentos": [
+        {
+          "id": "F11",
+          "tipo": "pedra lascada",
+          "x": 2,
+          "y": 4,
+          "confianca": 0.61,
+          "periodo": "fundação fictícia"
+        },
+        {
+          "id": "F12",
+          "tipo": "pedra lascada",
+          "x": 3,
+          "y": 4,
+          "confianca": 0.66,
+          "periodo": "fundação fictícia"
+        },
+        {
+          "id": "F13",
+          "tipo": "carvão",
+          "x": 3,
+          "y": 4,
+          "confianca": 0.74,
+          "periodo": "fundação fictícia"
+        },
+        {
+          "id": "F14",
+          "tipo": "osso",
+          "x": 6,
+          "y": 5,
+          "confianca": 0.49,
+          "periodo": "fundação fictícia"
+        },
+        {
+          "id": "F15",
+          "tipo": "cerâmica",
+          "x": 5,
+          "y": 4,
+          "confianca": 0.55,
+          "periodo": "fundação fictícia"
+        }
+      ]
+    }
+  ]
+}
